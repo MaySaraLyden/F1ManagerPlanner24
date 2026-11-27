@@ -1,4 +1,4 @@
-package app.data;
+package app.data.budget;
 
 import java.util.HashMap;
 
